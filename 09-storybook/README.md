@@ -24,8 +24,6 @@ Entries stay on the device. Backups are files the user controls.
 
 ## Screenshots
 
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder (take them on a phone). Remove this comment when all images show. -->
-
 **The Today screen with the timer**
 
 ![The Today screen with the timer](screenshots/01-today.png)

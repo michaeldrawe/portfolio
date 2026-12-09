@@ -21,9 +21,12 @@ Checking an automated system's output, and stopping it when it's wrong, is the s
 
 ## Screenshots
 
-Add to the `screenshots/` folder:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
 
-1. `01-workflow.png`: the n8n workflow canvas (zoomed out so the full flow shows)
-2. `02-frame.png`: a still frame from a finished video
+**The n8n workflow canvas (zoomed out so the full flow shows)**
 
-<!-- When the screenshots are added, show them here like this: ![n8n workflow](screenshots/01-workflow.png) -->
+![The n8n workflow canvas (zoomed out so the full flow shows)](screenshots/01-workflow.png)
+
+**A still frame from a finished video**
+
+![A still frame from a finished video](screenshots/02-frame.png)

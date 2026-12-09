@@ -45,13 +45,11 @@ Each project folder has a `screenshots/` folder, and its README lists exactly wh
 | 08 BookLens | Private repos `michaeldrawe/booklens-engine` and `michaeldrawe/books-distilled-pipeline`; show summaries and search, not long passages of book text |
 | 09 Storybook | Private repo `michaeldrawe/Storybook` (web app; use a sample entry) |
 
-Once a screenshot is in place, show it in that project's README. Each README ends with a commented-out example line, like this:
+**The images are already placed in each README.** Every README's "Screenshots" section already shows each image with a caption, pointing to a file name such as `screenshots/01-claims-board.png`. Until that file exists, the image shows as broken. So:
 
-```markdown
-![Claims board](screenshots/01-claims-board.png)
-```
-
-Add one such line per screenshot under the "Screenshots" heading, remove the "Add to the screenshots folder" instructions and the commented example, and delete the `screenshots/.gitkeep` file in any folder that now has images.
+- Upload each screenshot with **exactly** the file name its README uses (same spelling, lowercase, `.png`). It then appears on the page automatically, with no README edits needed.
+- If a screenshot can't be made, delete its caption and image line from the README rather than leaving a broken image.
+- When all of a project's images show, delete the `<!-- To finish ... -->` comment at the top of its Screenshots section and the `screenshots/.gitkeep` file in that folder.
 
 ## 3. Optional improvements
 
@@ -61,7 +59,7 @@ Add one such line per screenshot under the "Screenshots" heading, remove the "Ad
 
 ## 4. Final check, then go public
 
-1. Search the whole repo for `[CONFIRM`, `[FILL`, `TODO` and `.gitkeep`; none should be left except in this file.
+1. Search the whole repo for `[CONFIRM`, `[FILL`, `To finish`, `TODO` and `.gitkeep`; none should be left except in this file. Check that every image line points to a file that exists.
 2. Search for secrets: `key`, `token`, `password`, `secret`, `supabase.co`, `sk-`.
 3. Open every README on GitHub and check that the images show and the links work.
 4. Delete `TODO-BEFORE-PUBLIC.md` and `CLAUDE.md`, then commit.

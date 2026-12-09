@@ -20,9 +20,12 @@ The same skill applies to security work: sorting a large stream of noisy data do
 
 ## Screenshots
 
-Add to the `screenshots/` folder:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
 
-1. `01-workflow.png`: the n8n workflow
-2. `02-results.png`: a ranked list of pain points (blur usernames)
+**The n8n workflow**
 
-<!-- When the screenshots are added, show them here like this: ![Workflow](screenshots/01-workflow.png) -->
+![The n8n workflow](screenshots/01-workflow.png)
+
+**A ranked list of pain points (blur usernames)**
+
+![A ranked list of pain points (blur usernames)](screenshots/02-results.png)

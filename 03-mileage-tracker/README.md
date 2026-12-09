@@ -30,10 +30,16 @@ Delivery drivers can deduct business mileage, but only with a detailed log: ever
 
 ## Screenshots
 
-Add to the `screenshots/` folder (use sample trips, not your real addresses):
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder (use sample trips, not your real addresses). Remove this comment when all images show. -->
 
-1. `01-trip-log.png`: a day's trips
-2. `02-quarterly-summary.png`: quarterly and annual totals
-3. `03-address-book.png`: short codes and the addresses they expand to
+**A day's trips**
 
-<!-- When the screenshots are added, show them here like this: ![Trip log](screenshots/01-trip-log.png) -->
+![A day's trips](screenshots/01-trip-log.png)
+
+**Quarterly and annual totals**
+
+![Quarterly and annual totals](screenshots/02-quarterly-summary.png)
+
+**Short codes and the addresses they expand to**
+
+![Short codes and the addresses they expand to](screenshots/03-address-book.png)

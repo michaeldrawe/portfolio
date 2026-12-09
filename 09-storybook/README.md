@@ -24,9 +24,12 @@ Entries stay on the device. Backups are files the user controls.
 
 ## Screenshots
 
-Add to the `screenshots/` folder (take them on a phone):
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder (take them on a phone). Remove this comment when all images show. -->
 
-1. `01-today.png`: the Today screen with the timer
-2. `02-workshop.png`: a step in the Workshop
+**The Today screen with the timer**
 
-<!-- When the screenshots are added, show them here like this: ![Today screen](screenshots/01-today.png) -->
+![The Today screen with the timer](screenshots/01-today.png)
+
+**A step in the Workshop**
+
+![A step in the Workshop](screenshots/02-workshop.png)

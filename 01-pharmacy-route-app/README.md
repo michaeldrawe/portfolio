@@ -25,10 +25,16 @@ This app handles prescription deliveries, so nothing here shows patient names, a
 
 ## Screenshots
 
-Add to the `screenshots/` folder, using test data only:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder, using test data only. Remove this comment when all images show. -->
 
-1. `01-scan.png`: the scanning screen at load-out
-2. `02-route.png`: a planned route with its stops in order
-3. `03-done.png`: a completed route or summary
+**The scanning screen at load-out**
 
-<!-- When the screenshots are added, show them here like this: ![Scanning screen](screenshots/01-scan.png) -->
+![The scanning screen at load-out](screenshots/01-scan.png)
+
+**A planned route with its stops in order**
+
+![A planned route with its stops in order](screenshots/02-route.png)
+
+**A completed route or summary**
+
+![A completed route or summary](screenshots/03-done.png)

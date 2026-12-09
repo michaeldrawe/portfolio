@@ -32,11 +32,20 @@ These are the parts most relevant to a security role:
 
 ## Screenshots
 
-Add to the `screenshots/` folder, using **test data only** (no real owner names, addresses or claim amounts):
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder, using **test data only** (no real owner names, addresses or claim amounts). Remove this comment when all images show. -->
 
-1. `01-claims-board.png`: the Claims board showing claims by stage
-2. `02-work-this-claim.png`: the "Work this claim?" gate, which hides personal details
-3. `03-claim-timeline.png`: a claim's step-by-step timeline
-4. `04-state-rules.png`: a state's rules with their sources
+**The Claims board showing claims by stage**
 
-<!-- When the screenshots are added, show them here like this: ![Claims board](screenshots/01-claims-board.png) -->
+![The Claims board showing claims by stage](screenshots/01-claims-board.png)
+
+**The "Work this claim?" gate, which hides personal details**
+
+![The "Work this claim?" gate, which hides personal details](screenshots/02-work-this-claim.png)
+
+**A claim's step-by-step timeline**
+
+![A claim's step-by-step timeline](screenshots/03-claim-timeline.png)
+
+**A state's rules with their sources**
+
+![A state's rules with their sources](screenshots/04-state-rules.png)

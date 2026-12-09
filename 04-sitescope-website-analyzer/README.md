@@ -33,10 +33,16 @@ The free report shows the scores, issue counts and the ADA risk level. The full 
 
 ## Screenshots
 
-Add to the `screenshots/` folder:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
 
-1. `01-enter-url.png`: the starting screen
-2. `02-scores.png`: a report's scores for each area
-3. `03-security-findings.png`: security header and HTTPS findings
+**The starting screen**
 
-<!-- When the screenshots are added, show them here like this: ![Report scores](screenshots/02-scores.png) -->
+![The starting screen](screenshots/01-enter-url.png)
+
+**A report's scores for each area**
+
+![A report's scores for each area](screenshots/02-scores.png)
+
+**Security header and HTTPS findings**
+
+![Security header and HTTPS findings](screenshots/03-security-findings.png)

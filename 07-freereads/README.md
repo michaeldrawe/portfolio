@@ -26,9 +26,12 @@ A small Mac app that:
 
 ## Screenshots
 
-Add to the `screenshots/` folder:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
 
-1. `01-results.png`: ranked free titles with their scores and reasons
-2. `02-taste-note.png`: the editable taste note
+**Ranked free titles with their scores and reasons**
 
-<!-- When the screenshots are added, show them here like this: ![Results](screenshots/01-results.png) -->
+![Ranked free titles with their scores and reasons](screenshots/01-results.png)
+
+**The editable taste note**
+
+![The editable taste note](screenshots/02-taste-note.png)

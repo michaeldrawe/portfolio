@@ -29,9 +29,12 @@ download from my own library → split into chapters → transcribe (Whisper) �
 
 ## Screenshots
 
-Add to the `screenshots/` folder:
+<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
 
-1. `01-search.png`: searching across transcripts
-2. `02-book.png`: a book's chapter summaries (show summaries, not long passages of the book's text)
+**Searching across transcripts**
 
-<!-- When the screenshots are added, show them here like this: ![Search](screenshots/01-search.png) -->
+![Searching across transcripts](screenshots/01-search.png)
+
+**A book's chapter summaries (show summaries, not long passages of the book's text)**
+
+![A book's chapter summaries (show summaries, not long passages of the book's text)](screenshots/02-book.png)

@@ -10,7 +10,7 @@ I saw it from the driver's seat: drivers sorted and sequenced their deliveries b
 
 ## What I built
 
-- **Barcode scanning** at load-out, so every package is checked onto the route.
+- **A bagging board** that shows every stop's barcode, grouped by facility, so each bag can be scanned onto the right route.
 - **Route planning** that puts the stops in a sensible order before the driver leaves.
 - **Driver feedback loop:** I collect problems from drivers and ship fixes after launch.
 

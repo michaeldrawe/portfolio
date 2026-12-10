@@ -1,7 +1,7 @@
 # SiteScope: Website Health, Accessibility and AI Readiness Analyzer
 
 **Role:** Designer and builder (built with Claude Code)
-**Stack:** Next.js, TypeScript, Tailwind CSS; Stripe and Upstash Redis for the paid tier
+**Stack:** Next.js, TypeScript, Tailwind CSS; Stripe and Upstash Redis for an optional paid tier
 **Status:** Working prototype
 
 ## The problem
@@ -21,15 +21,17 @@ Paste a website address and get a report scored in six areas:
 | Content and conversion | Contact paths, calls to action, trust signals |
 | Overlooked facts | Detected tech stack, hosting and CDN, last-updated date |
 
-## Free and paid reports
+## The report is free
 
-The free report shows the scores, issue counts and the ADA risk level. The full report ($29) shows every finding with its business impact and the steps to fix it.
+Every report is free and complete: the scores, the ADA risk level, and every finding with its business impact and the steps to fix it. It also gives a fix brief to hand to an AI coding tool.
+
+A paid version is built but switched off. Adding Stripe and Upstash keys turns on a $29 unlock and shareable report links.
 
 ## Security decisions
 
-- **Payment is verified on the server.** The full report stays on the server until Stripe confirms payment, so it can't be unlocked by changing anything in the browser.
 - **Secrets come from environment variables**, never from code.
-- Shareable report links expire after 30 days.
+- **If payments are switched on, payment is checked on the server.** The full report stays on the server until Stripe confirms payment, so it can't be unlocked by changing anything in the browser.
+- Shareable report links (paid version) expire after 30 days.
 
 ## Screenshots
 
@@ -37,9 +39,9 @@ The free report shows the scores, issue counts and the ADA risk level. The full 
 
 ![The starting screen](screenshots/01-enter-url.png)
 
-**A report's scores for each area**
+**The top of a report: the overall score, the facts found, and the first area's findings with their fixes**
 
-![A report's scores for each area](screenshots/02-scores.png)
+![The overall score, the facts found, and the first area's findings with their fixes](screenshots/02-scores.png)
 
 **Security header and HTTPS findings**
 

@@ -19,7 +19,7 @@ U.S. Army veteran (Operation Iraqi Freedom). B.S. in Software Engineering, Weber
 | [Impossible Orders documentary pipeline](05-impossible-orders-pipeline/) | 53-node n8n workflow that turns a topic into a narrated documentary video | n8n, ElevenLabs, AI image and script tools | Stopped publishing when the AI invented facts; redesigned around verified sources |
 | [Demand-discovery workflows](06-demand-discovery-workflows/) | Finds recurring customer problems in Reddit posts and YouTube comments | n8n, AI | Uses only public posts |
 | [FreeReads](07-freereads/) | Mac app that finds free Audible titles ranked by your taste | Python, macOS, Claude API | Sign-in kept in the macOS Keychain |
-| [BookLens](08-booklens/) | Turns an Audible library into searchable transcripts and summaries | Python, Whisper, ffmpeg, launchd | Local-only service on 127.0.0.1 with a token; secrets never stored in code |
+| [BookLens](08-booklens/) | Turns an Audible library into searchable transcripts and summaries | Python, Whisper, ffmpeg, launchd, Flask, Postgres | Local-only service on 127.0.0.1 with a token; secrets never stored in code |
 | [Storybook](09-storybook/) | Phone-first daily journal for the "Homework for Life" practice | JavaScript, installable web app (PWA) | Entries stay on the device; user-controlled backup |
 
 ## How I work

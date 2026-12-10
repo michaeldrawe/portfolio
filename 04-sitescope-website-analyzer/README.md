@@ -33,8 +33,6 @@ The free report shows the scores, issue counts and the ADA risk level. The full 
 
 ## Screenshots
 
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
-
 **The starting screen**
 
 ![The starting screen](screenshots/01-enter-url.png)

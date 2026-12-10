@@ -10,12 +10,13 @@ Small businesses lose customers, and sometimes face ADA demand letters, because 
 
 ## What I built
 
-Paste a website address and get a report scored in six areas:
+Paste a website address and get a report that scores six areas and lists facts most owners never check:
 
 | Area | Examples of what it checks |
 | --- | --- |
 | Accessibility (ADA / WCAG) | Missing alt text, unlabeled forms, empty links and buttons, heading structure, tab order, duplicate IDs |
-| Performance and best practices | **HTTPS, security headers**, page weight, render-blocking scripts, layout shift |
+| Performance and best practices | Page weight, render-blocking scripts, number of scripts, images without sizes (layout shift) |
+| Security | **HTTPS, HSTS, Content-Security-Policy, clickjacking protection** and other security headers, cookie flags, mixed content, insecure forms, software versions shown in headers |
 | SEO | Title and description, single H1, canonical link, Open Graph tags |
 | AI readiness | Whether AI crawlers are blocked, structured data, JavaScript-only content, `llms.txt` |
 | Content and conversion | Contact paths, calls to action, trust signals |

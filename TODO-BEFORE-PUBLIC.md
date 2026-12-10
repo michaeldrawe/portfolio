@@ -42,7 +42,7 @@ Each project folder has a `screenshots/` folder, and its README lists exactly wh
 | 05 Impossible Orders | Michael's n8n instance |
 | 06 Demand-discovery workflows | Michael's n8n instance; blur Reddit and YouTube usernames |
 | 07 FreeReads | Private repo `michaeldrawe/look-for-free-reads` (Mac app) |
-| 08 BookLens | Private repos `michaeldrawe/booklens-engine` and `michaeldrawe/books-distilled-pipeline`; show summaries and search, not long passages of book text |
+| 08 BookLens | Private repos `michaeldrawe/booklens-engine` and `michaeldrawe/books-distilled-pipeline`; the screens are the web app in `michaeldrawe/Book-knowledge-into-business`. Show summaries and search, not long passages of book text |
 | 09 Storybook | Private repo `michaeldrawe/Storybook` (web app; use a sample entry) |
 
 **The images are already placed in each README.** Every README's "Screenshots" section already shows each image with a caption, pointing to a file name such as `screenshots/01-claims-board.png`. Until that file exists, the image shows as broken. So:
@@ -63,8 +63,8 @@ Each project folder has a `screenshots/` folder, and its README lists exactly wh
 | 04 SiteScope | **Agent** | Runs locally with no keys. Needs internet to analyze a site. |
 | 05 Impossible Orders | **Michael** | It's in his n8n account. A still frame comes from one of his finished videos. |
 | 06 Demand-discovery workflows | **Michael** | It's in his n8n account. |
-| 07 FreeReads | **Michael** | It's a Mac app signed in to his Audible account. |
-| 08 BookLens | **Michael** | It runs on his Mac over his own library. |
+| 07 FreeReads | **Agent** (done) | Its page runs locally on made-up sample titles, with no Audible sign-in. |
+| 08 BookLens | **Agent** (done) | The web app runs locally on a throwaway database with made-up sample books. |
 | 09 Storybook | **Agent** (or Michael on his phone) | A static web page. Its data stays in the browser. |
 
 ### Rules for the agent
@@ -170,8 +170,6 @@ Everything is stored in that browser only, so nothing real is there. Use a phone
 | 01 Pharmacy route app | `01-scan.png`, `02-route.png`, `03-done.png` | Use a test route with fake stops, never real patients. On a phone is fine. |
 | 05 Impossible Orders | `01-workflow.png`, `02-frame.png` | In n8n, open the workflow, zoom out until the whole flow fits, and check that no credential names show. For the frame, pause one of your published videos. |
 | 06 Demand-discovery | `01-workflow.png`, `02-results.png` | The n8n canvas, plus one results sheet or output. Blur Reddit and YouTube usernames. |
-| 07 FreeReads | `01-results.png`, `02-taste-note.png` | On the Mac: a Free titles list after a scan, and the taste note. Only titles and scores should show, with no account details. |
-| 08 BookLens | `01-search.png`, `02-book.png` | A transcript search for a common word, and one book's chapter summaries. Show summaries only, not long passages from the book. |
 
 On a Mac, **Shift-Cmd-4** then **Space** then a click on the window takes a clean shot of one window. Rename the file to the name above and upload it to that folder. On GitHub that's the folder → **Add file → Upload files**.
 

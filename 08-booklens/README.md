@@ -29,7 +29,7 @@ download from my own library → split into chapters → transcribe (Whisper) �
 
 ## Screenshots
 
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
+The screenshots use made-up sample titles and authors, not my own library.
 
 **Searching across transcripts**
 

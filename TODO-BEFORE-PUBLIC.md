@@ -35,7 +35,7 @@ Each project folder has a `screenshots/` folder, and its README lists exactly wh
 
 | Folder | Source |
 | --- | --- |
-| 01 Pharmacy route app | Not on GitHub as far as we know; ask Michael where it runs |
+| 01 Pharmacy route app | Private repo `michaeldrawe/openclaw-apps` (the bagging board and the route planner). Its data file holds real facility names, addresses and barcodes: replace it with fake data in the copy |
 | 02 Surplus claims app | Private repo `michaeldrawe/family_legacy_recovery-surplus-app` (run locally with test data; see its README) |
 | 03 Mileage tracker | Private repo `michaeldrawe/mileage` (new web app); the Google Apps Script version lives in Google Sheets |
 | 04 SiteScope | Private repo `michaeldrawe/Website-analyzer`; analyze a public test site, not a client's |
@@ -57,7 +57,7 @@ Each project folder has a `screenshots/` folder, and its README lists exactly wh
 
 | Folder | Who | Why |
 | --- | --- | --- |
-| 01 Pharmacy route app | **Michael** | The code hasn't been found. Ask Michael where it runs before doing anything. |
+| 01 Pharmacy route app | **Agent** (done) | Runs locally with its data file swapped for made-up facilities. |
 | 02 Surplus claims app | **Agent** | Runs locally with fake data. Needs Docker. |
 | 03 Mileage tracker | **Agent** | Runs locally with fake data. Needs Docker. |
 | 04 SiteScope | **Agent** | Runs locally with no keys. Needs internet to analyze a site. |
@@ -167,7 +167,6 @@ Everything is stored in that browser only, so nothing real is there. Use a phone
 
 | Folder | File names | What to do |
 | --- | --- | --- |
-| 01 Pharmacy route app | `01-scan.png`, `02-route.png`, `03-done.png` | Use a test route with fake stops, never real patients. On a phone is fine. |
 | 05 Impossible Orders | `01-workflow.png`, `02-frame.png` | In n8n, open the workflow, zoom out until the whole flow fits, and check that no credential names show. For the frame, pause one of your published videos. |
 | 06 Demand-discovery | `01-workflow.png`, `02-results.png` | The n8n canvas, plus one results sheet or output. Blur Reddit and YouTube usernames. |
 

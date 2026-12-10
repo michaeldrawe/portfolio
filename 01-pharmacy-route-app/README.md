@@ -10,7 +10,7 @@ I saw it from the driver's seat: drivers sorted and sequenced their deliveries b
 
 ## What I built
 
-- **Barcode scanning** at load-out, so every package is checked onto the route.
+- **A bagging board** that shows every stop's barcode, grouped by facility, so each bag can be scanned onto the right route.
 - **Route planning** that puts the stops in a sensible order before the driver leaves.
 - **Driver feedback loop:** I collect problems from drivers and ship fixes after launch.
 
@@ -21,20 +21,18 @@ I saw it from the driver's seat: drivers sorted and sequenced their deliveries b
 
 ## Privacy
 
-This app handles prescription deliveries, so nothing here shows patient names, addresses, medications or any other health information. Screenshots use test data only.
+This app handles prescription deliveries, so nothing here shows patient names, addresses, medications or any other health information. The screenshots use made-up facilities, fake barcodes and the addresses of public buildings.
 
 ## Screenshots
 
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder, using test data only. Remove this comment when all images show. -->
+**The bagging board: every stop's barcode, grouped by facility**
 
-**The scanning screen at load-out**
+![The bagging board: every stop's barcode, grouped by facility](screenshots/01-scan.png)
 
-![The scanning screen at load-out](screenshots/01-scan.png)
+**The route planner: stops by zone, north to south, with three picked and numbered**
 
-**A planned route with its stops in order**
+![The route planner: stops by zone, north to south, with three picked and numbered](screenshots/02-route.png)
 
-![A planned route with its stops in order](screenshots/02-route.png)
+**Searching the board by route code, here for two facilities**
 
-**A completed route or summary**
-
-![A completed route or summary](screenshots/03-done.png)
+![Searching the board by route code, here for two facilities](screenshots/03-done.png)

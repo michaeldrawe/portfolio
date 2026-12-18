@@ -32,8 +32,6 @@ These are the parts most relevant to a security role:
 
 ## Screenshots
 
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder, using **test data only** (no real owner names, addresses or claim amounts). Remove this comment when all images show. -->
-
 **The Claims board showing claims by stage**
 
 ![The Claims board showing claims by stage](screenshots/01-claims-board.png)
@@ -45,7 +43,3 @@ These are the parts most relevant to a security role:
 **A claim's step-by-step timeline**
 
 ![A claim's step-by-step timeline](screenshots/03-claim-timeline.png)
-
-**A state's rules with their sources**
-
-![A state's rules with their sources](screenshots/04-state-rules.png)

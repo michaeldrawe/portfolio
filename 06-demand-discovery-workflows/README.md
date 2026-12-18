@@ -17,15 +17,3 @@ Before spending weeks building something, I wanted evidence that people actually
 ## Why it matters
 
 The same skill applies to security work: sorting a large stream of noisy data down to the few items that need a person's attention.
-
-## Screenshots
-
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
-
-**The n8n workflow**
-
-![The n8n workflow](screenshots/01-workflow.png)
-
-**A ranked list of pain points (blur usernames)**
-
-![A ranked list of pain points (blur usernames)](screenshots/02-results.png)

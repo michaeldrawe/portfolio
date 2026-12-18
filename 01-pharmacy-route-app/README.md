@@ -6,7 +6,7 @@
 
 ## The problem
 
-I saw it from the driver's seat: drivers sorted and sequenced their deliveries by hand before leaving the pharmacy, which delayed departures and made it easy to miss a stop. [CONFIRM this matches how it worked before the app.]
+I saw it from the driver's seat: drivers sorted and sequenced their deliveries by hand before leaving the pharmacy, which delayed departures and made it easy to miss a stop.
 
 ## What I built
 
@@ -17,7 +17,7 @@ I saw it from the driver's seat: drivers sorted and sequenced their deliveries b
 ## Results
 
 - Adopted by the pharmacy for its drivers.
-- [FILL: number of drivers using it] drivers use it. [FILL: load-out time before and after, even a rough estimate from the pharmacy manager.]
+- 12 drivers use it.
 
 ## Privacy
 

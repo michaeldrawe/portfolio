@@ -4,7 +4,7 @@ I build working tools that solve real problems in my own work, using AI coding t
 
 U.S. Army veteran (Operation Iraqi Freedom). B.S. in Software Engineering, Weber State University. Nearly eight years supporting healthcare software at Henry Schein, and hospital software at 3M.
 
-**What I'm working toward:** an entry-level cybersecurity / SOC analyst role. Several projects below show the security habits I bring to that work: access control enforced in the database, audit trails that can't be edited, automatic sign-out, and secrets kept out of code.
+**What I'm working toward:** a business systems or automation analyst role, where I turn slow manual processes into tools people actually use. Several projects below also show the security habits I build in: access control enforced in the database, audit trails that can't be edited, automatic sign-out, and secrets kept out of code.
 
 > The source code for these projects is private. Each folder describes what the project does, how it works, and the decisions behind it, with screenshots. Code samples and walkthroughs are available on request.
 

@@ -15,18 +15,6 @@ Making a narrated history documentary takes days of research, writing, voice rec
 
 ## What I learned: knowing when to stop automating
 
-The AI invented historical details that sounded right but weren't. I **stopped publishing** rather than put out false history, and started redesigning the script stage to **work from verified sources first**. [CONFIRM: say "rebuilt" instead of "redesigning" only if the source-first version is running.]
+The AI invented historical details that sounded right but weren't. I **stopped publishing** rather than put out false history, and started redesigning the script stage to **work from verified sources first**.
 
 Checking an automated system's output, and stopping it when it's wrong, is the same habit security work depends on.
-
-## Screenshots
-
-<!-- To finish: upload each image to screenshots/ with exactly the file name used below. Screenshots are kept in the `screenshots/` folder. Remove this comment when all images show. -->
-
-**The n8n workflow canvas (zoomed out so the full flow shows)**
-
-![The n8n workflow canvas (zoomed out so the full flow shows)](screenshots/01-workflow.png)
-
-**A still frame from a finished video**
-
-![A still frame from a finished video](screenshots/02-frame.png)

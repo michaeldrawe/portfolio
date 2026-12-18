@@ -16,4 +16,4 @@ Before spending weeks building something, I wanted evidence that people actually
 
 ## Why it matters
 
-The same skill applies to security work: sorting a large stream of noisy data down to the few items that need a person's attention.
+The same skill applies to any business process: sorting a large stream of noisy data down to the few items that need a person's attention.

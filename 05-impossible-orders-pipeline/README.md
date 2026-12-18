@@ -17,4 +17,4 @@ Making a narrated history documentary takes days of research, writing, voice rec
 
 The AI invented historical details that sounded right but weren't. I **stopped publishing** rather than put out false history, and started redesigning the script stage to **work from verified sources first**.
 
-Checking an automated system's output, and stopping it when it's wrong, is the same habit security work depends on.
+Checking an automated system's output, and stopping it when it's wrong, matters as much as building it: an automation people can't trust saves no one time.

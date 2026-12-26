@@ -6,7 +6,7 @@ U.S. Army veteran (Operation Iraqi Freedom). B.S. in Software Engineering, Weber
 
 ## Systems analysis
 
-### Delivery barcode board
+### DeliveryBoard, a delivery barcode board
 
 **The problem:** the pharmacy kept every delivery barcode in one long Google Doc of images. Drivers scrolled through it on a computer or printed it out, with no way to search by facility, so finding each barcode meant looking by eye. New drivers were slowest, both at bagging and at finding the places they delivered to. I saw it from the driver's seat.
 

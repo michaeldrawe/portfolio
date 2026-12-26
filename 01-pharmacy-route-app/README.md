@@ -1,6 +1,6 @@
 # Pharmacy Delivery Barcode Board and Route Planner
 
-**For:** Healthcare Pharmaceuticals, a pharmacy delivering to assisted living facilities, skilled nursing facilities and group homes across northern Utah, from Logan to Santaquin and from Grantsville to Heber City
+**For:** a regional pharmacy delivering to assisted living facilities, skilled nursing facilities and group homes across northern Utah, from Logan to Santaquin and from Grantsville to Heber City
 **Role:** Designer and builder (built with Claude); I also ran the routes it supports
 **Status:** Used by 12 delivery drivers in 2026
 
@@ -18,6 +18,10 @@ I saw it from the driver's seat. Every barcode was a picture in one long Google 
 
 - 12 delivery drivers used it in 2026.
 - By my own estimate, finding one barcode took about 30 seconds in the old Google Doc. On the board it took about 10 seconds by scrolling, and about 2 seconds once a driver typed the facility's code.
+
+## The analysis behind it
+
+[Read the short write-up](route-app-writeup.md): the problem, requirements, user stories, tests and who did what.
 
 ## Privacy
 

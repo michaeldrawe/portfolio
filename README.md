@@ -1,33 +1,46 @@
-# Michael Drawe — Project Portfolio
+# Michael Drawe: Portfolio
 
-I build working tools that solve real problems in my own work, using AI coding tools (mainly Claude and Claude Code), n8n, Google Apps Script, and cloud databases. I write the requirements, design how the data and access rules work, test every change, and keep the tools running for the people who use them.
+I'm working toward a **business systems analyst** role. I map how work actually gets done, write down what people need, then build, test and fix the tools that do it. I build with AI coding tools (mainly Claude and Claude Code), n8n, Google Apps Script and cloud databases.
 
-U.S. Army veteran (Operation Iraqi Freedom). B.S. in Software Engineering, Weber State University. Nearly eight years supporting healthcare software at Henry Schein, and hospital software at 3M.
+U.S. Army veteran (Operation Iraqi Freedom). B.S. in Software Engineering, Weber State University. Nearly eight years at Henry Schein supporting standard and enterprise dental offices with their practice software, promoted three times.
 
-**What I'm working toward:** a business systems or automation analyst role, where I turn slow manual processes into tools people actually use. Several projects below also show the security habits I build in: access control enforced in the database, audit trails that can't be edited, automatic sign-out, and secrets kept out of code.
+## Systems analysis
 
-> The source code for these projects is private. Each folder describes what the project does, how it works, and the decisions behind it, with screenshots. Code samples and walkthroughs are available on request.
+### Delivery barcode board
 
-## Projects
+**The problem:** the pharmacy kept every delivery barcode in one long Google Doc of images. Drivers scrolled through it on a computer or printed it out, with no way to search by facility, so finding each barcode meant looking by eye. New drivers were slowest, both at bagging and at finding the places they delivered to. I saw it from the driver's seat.
 
-| Project | What it is | Built with | Security and privacy highlights |
-| --- | --- | --- | --- |
-| [Pharmacy route app](01-pharmacy-route-app/) | Barcode-scanning and route-planning app for prescription delivery drivers; adopted by the pharmacy | Built with Claude | No patient data shown here |
-| [Surplus funds claims app](02-surplus-claims-app/) | Internal case-management app for a surplus-funds recovery business | Next.js, React, Supabase (Postgres), Vercel | Row-level security, append-only audit timeline, 15-minute sign-out on every device, pgTAP database tests |
-| [Mileage tracker](03-mileage-tracker/) | Business mileage log with IRS-rate totals and CSV export | React, Vite, Supabase; earlier version in Google Apps Script | Passwordless login, every row scoped to its owner by row-level security |
-| [SiteScope website analyzer](04-sitescope-website-analyzer/) | Scores a website on accessibility, security headers, SEO and AI readiness | Next.js, TypeScript | Checks HTTPS and security headers; the optional paid tier is verified on the server |
-| [Impossible Orders documentary pipeline](05-impossible-orders-pipeline/) | 53-node n8n workflow that turns a topic into a narrated documentary video | n8n, ElevenLabs, AI image and script tools | Stopped publishing when the AI invented facts; redesigned around verified sources |
-| [Demand-discovery workflows](06-demand-discovery-workflows/) | Finds recurring customer problems in Reddit posts and YouTube comments | n8n, AI | Uses only public posts |
-| [FreeReads](07-freereads/) | Mac app that finds free Audible titles ranked by your taste | Python, macOS, Claude API | Sign-in kept in the macOS Keychain |
-| [BookLens](08-booklens/) | Turns an Audible library into searchable transcripts and summaries | Python, Whisper, ffmpeg, launchd, Flask, Postgres | Local-only service on 127.0.0.1 with a token; secrets never stored in code |
-| [Storybook](09-storybook/) | Phone-first daily journal for the "Homework for Life" practice | JavaScript, installable web app (PWA) | Entries stay on the device; user-controlled backup |
+**Who needed what:** drivers needed to type a facility's code and see only its barcodes, ready for their handheld scanner, whatever order they bagged in: as medications arrived, biggest batch first, or all at the end. New drivers also needed a quick way to get their stops into maps. 12 delivery drivers used it in 2026.
+
+**What I built:** one board with every delivery barcode and one search box. A driver types the short codes of the facilities they're bagging for, and only those barcodes show, so nobody has to scroll or look by eye. A route planner opened the driver's stops in Google Maps in the order they chose. A handheld scanner reads the barcode; the board itself doesn't record scans.
+
+**Result (my estimate):** finding one barcode took about 30 seconds in the old Google Doc. With the board it took about 10 seconds by scrolling, and about 2 seconds once a driver types the facility's code.
+
+**How I documented and tested it:** afterward, with AI help, I wrote it up the way an analyst would: a step-by-step map of a delivery run, requirements, user stories with acceptance criteria and a test plan. With made-up stops, the search, barcode-size and stop-order rules passed. Two gaps turned up and are written down: a required stop can't be moved to first, and drivers' feedback messages weren't reaching me.
+
+**What changed over time:** new drivers used the route planner to learn where the facilities were, and once they knew, few needed it, so I took it off the main menu on September 1. I also cut the board down to the barcodes and one search box, removing about 2,900 lines of code.
+
+[Write-up and screenshots](https://github.com/michaeldrawe/portfolio/tree/main/01-pharmacy-route-app)
+
+## Tools I've built
+
+| Tool | What it does | Result |
+| --- | --- | --- |
+| [Case tracking and compliance app](https://github.com/michaeldrawe/portfolio/tree/main/02-case-tracking-app) | Tracks each case from first lead to close, keeps each state's rules with their sources, and won't produce a document until those rules are confirmed current | In use; pulled 60 emails and 19 attached files from 36 government offices into the app |
+| [Mileage tracker](https://github.com/michaeldrawe/portfolio/tree/main/03-mileage-tracker) | Google Apps Script and the Google Maps API turn short address codes into tax-ready trip logs; a newer web app version is in progress | 5,000+ trips logged for 2024 and 2025; about 15 minutes a day saved |
+| [Impossible Orders pipeline](https://github.com/michaeldrawe/portfolio/tree/main/05-impossible-orders-pipeline) | 53-node n8n workflow that turns a topic into a narrated documentary video | About $65 to $75 a run; I stopped publishing when the AI invented facts and redesigned it around verified sources |
+
+**Also built:** [SiteScope website analyzer](https://github.com/michaeldrawe/portfolio/tree/main/04-sitescope-website-analyzer), [demand-discovery workflows](https://github.com/michaeldrawe/portfolio/tree/main/06-demand-discovery-workflows), [FreeReads](https://github.com/michaeldrawe/portfolio/tree/main/07-freereads), [BookLens](https://github.com/michaeldrawe/portfolio/tree/main/08-booklens) and [Storybook](https://github.com/michaeldrawe/portfolio/tree/main/09-storybook).
 
 ## How I work
 
 1. **Start from a real problem**, usually one I hit myself on the job.
-2. **Write the spec first**: who uses it, what they need to do, what must never happen.
+2. **Write down who uses it**, what they need to do, and what must never happen.
 3. **Build with AI tools, then check the result**: run the tests, try the edge cases, read what changed.
 4. **Ship it to real users and keep fixing** based on what they report.
+5. **Build safety in from the start**: access rules enforced in the database and audit trails people can't edit. See my [threat model of the case tracking app](https://github.com/michaeldrawe/threat-model).
+
+> The source code for these projects is private. Each folder describes what the project does, how it works and the decisions behind it, with screenshots. Walkthroughs are available on request.
 
 ## Contact
 
